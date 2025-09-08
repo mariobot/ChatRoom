@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ChatRoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|d:\\chatroom\\clientmb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|solutionrelative:clientmb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|d:\\chatroom\\clientmb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|solutionrelative:clientmb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|D:\\ChatRoom\\clientmb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|solutionrelative:clientmb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|d:\\chatroom\\chatroom.client\\clientcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|solutionrelative:chatroom.client\\clientcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|d:\\chatroom\\clientmb\\clientmb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9811965D-85E9-4048-964E-1422AE346FD6}|ClientMB\\ClientMB.csproj|solutionrelative:clientmb\\clientmb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1BF8E5-3F53-4A3F-BFB6-E57545145721}|ChatRoom.Common\\ChatRoom.Common.csproj|d:\\chatroom\\chatroom.common\\ichannelgrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1BF8E5-3F53-4A3F-BFB6-E57545145721}|ChatRoom.Common\\ChatRoom.Common.csproj|solutionrelative:chatroom.common\\ichannelgrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|d:\\chatroom\\chatroom.client\\chatroom.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|solutionrelative:chatroom.client\\chatroom.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Preview\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|d:\\chatroom\\chatroom.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|solutionrelative:chatroom.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9235475C-82D5-4241-B735-64C27EEB5677}|ChatRoom.Service\\ChatRoom.Service.csproj|d:\\chatroom\\chatroom.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9235475C-82D5-4241-B735-64C27EEB5677}|ChatRoom.Service\\ChatRoom.Service.csproj|solutionrelative:chatroom.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9235475C-82D5-4241-B735-64C27EEB5677}|ChatRoom.Service\\ChatRoom.Service.csproj|d:\\chatroom\\chatroom.service\\channelgrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9235475C-82D5-4241-B735-64C27EEB5677}|ChatRoom.Service\\ChatRoom.Service.csproj|solutionrelative:chatroom.service\\channelgrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF1BF8E5-3F53-4A3F-BFB6-E57545145721}|ChatRoom.Common\\ChatRoom.Common.csproj|d:\\chatroom\\chatroom.common\\chatmsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF1BF8E5-3F53-4A3F-BFB6-E57545145721}|ChatRoom.Common\\ChatRoom.Common.csproj|solutionrelative:chatroom.common\\chatmsg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{499C1951-DF17-41BE-957E-D91AB8CCFC91}|Solution Items{499C1951-DF17-41BE-957E-D91AB8CCFC91}|D:\\ChatRoom\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{499C1951-DF17-41BE-957E-D91AB8CCFC91}|Solution Items{499C1951-DF17-41BE-957E-D91AB8CCFC91}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|d:\\chatroom\\chatroom.client\\streamobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E091379-A281-46E8-B748-76954C02D691}|ChatRoom.Client\\ChatRoom.Client.csproj|solutionrelative:chatroom.client\\streamobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientContext.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Client\\ClientContext.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Client\\ClientContext.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Client\\ClientContext.cs",
+              "RelativeToolTip": "ChatRoom.Client\\ClientContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:23:52.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ClientMB\\Program.cs",
+              "RelativeDocumentMoniker": "ClientMB\\Program.cs",
+              "ToolTip": "D:\\ChatRoom\\ClientMB\\Program.cs",
+              "RelativeToolTip": "ClientMB\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T09:14:26.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ClientMB\\Form1.cs",
+              "RelativeDocumentMoniker": "ClientMB\\Form1.cs",
+              "ToolTip": "D:\\ChatRoom\\ClientMB\\Form1.cs",
+              "RelativeToolTip": "ClientMB\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:30:16.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\ChatRoom\\ClientMB\\Form1.cs",
+              "RelativeDocumentMoniker": "ClientMB\\Form1.cs",
+              "ToolTip": "D:\\ChatRoom\\ClientMB\\Form1.cs [Design]",
+              "RelativeToolTip": "ClientMB\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T01:47:23.549Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IChannelGrain.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Common\\IChannelGrain.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Common\\IChannelGrain.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Common\\IChannelGrain.cs",
+              "RelativeToolTip": "ChatRoom.Common\\IChannelGrain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T23:04:19.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientMB.csproj",
+              "DocumentMoniker": "D:\\ChatRoom\\ClientMB\\ClientMB.csproj",
+              "RelativeDocumentMoniker": "ClientMB\\ClientMB.csproj",
+              "ToolTip": "D:\\ChatRoom\\ClientMB\\ClientMB.csproj",
+              "RelativeToolTip": "ClientMB\\ClientMB.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-08T01:48:16.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChannelGrain.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Service\\ChannelGrain.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Service\\ChannelGrain.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Service\\ChannelGrain.cs",
+              "RelativeToolTip": "ChatRoom.Service\\ChannelGrain.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T22:52:36.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Service\\Program.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Service\\Program.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Service\\Program.cs",
+              "RelativeToolTip": "ChatRoom.Service\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T22:46:38.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatRoom.Client.csproj",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Client\\ChatRoom.Client.csproj",
+              "RelativeDocumentMoniker": "ChatRoom.Client\\ChatRoom.Client.csproj",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Client\\ChatRoom.Client.csproj",
+              "RelativeToolTip": "ChatRoom.Client\\ChatRoom.Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-15T22:58:39.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Client\\Program.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Client\\Program.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Client\\Program.cs",
+              "RelativeToolTip": "ChatRoom.Client\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T22:58:43.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Preview\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Preview\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAN4UAAAAAAAAAAAQwPQUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-08T09:09:19.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChatMsg.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Common\\ChatMsg.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Common\\ChatMsg.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Common\\ChatMsg.cs",
+              "RelativeToolTip": "ChatRoom.Common\\ChatMsg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T01:48:29.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StreamObserver.cs",
+              "DocumentMoniker": "D:\\ChatRoom\\ChatRoom.Client\\StreamObserver.cs",
+              "RelativeDocumentMoniker": "ChatRoom.Client\\StreamObserver.cs",
+              "ToolTip": "D:\\ChatRoom\\ChatRoom.Client\\StreamObserver.cs",
+              "RelativeToolTip": "ChatRoom.Client\\StreamObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-15T22:59:10.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\ChatRoom\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\ChatRoom\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-01-15T22:52:11.972Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1064,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

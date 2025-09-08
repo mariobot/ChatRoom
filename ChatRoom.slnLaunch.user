@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ChatRoom.Client\\ChatRoom.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ChatRoom.Service\\ChatRoom.Service.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ClientMB\\ClientMB.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
